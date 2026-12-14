@@ -155,14 +155,6 @@ I enjoy developing end-to-end AI applications—from data preprocessing and mode
 
 </div>
 
----
-
-## 📈 Contribution Graph
-
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jiten28&theme=tokyo-night&hide_border=true)](https://github.com/Jiten28)
-
----
-
 ## 🐍 Contribution Snake
 
 <div align="center">
